@@ -679,4 +679,3 @@ function showYesterdaySummary() {
     messageBox.style.color = "green";
   }
 }
-localStorage.clear();
