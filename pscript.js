@@ -583,9 +583,9 @@ function renderCharts() {
 }
 
 // ===== AUTO LOAD CHARTS =====
-window.addEventListener("load", () => {
-  renderCharts();
-});
+// window.addEventListener("load", () => {
+//   renderCharts();
+// });
 
 // Update charts whenever food is added
 document.getElementById("add-food-btn").addEventListener("click", renderCharts);
@@ -653,12 +653,12 @@ function saveUserData() {
 
   localStorage.setItem(email + "_tracker", JSON.stringify(data));
 }
-window.addEventListener("load", () => {
-  if (localStorage.getItem("isLoggedIn") === "true") {
-    loadUserData();
-    showYesterdaySummary();
-  }
-});
+// window.addEventListener("load", () => {
+//   if (localStorage.getItem("isLoggedIn") === "true") {
+//     loadUserData();
+//     showYesterdaySummary();
+//   }
+// });
 function showYesterdaySummary() {
   const email = getCurrentUserEmail();
   const data = JSON.parse(localStorage.getItem(email + "_progress")) || {};
