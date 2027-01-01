@@ -356,7 +356,7 @@ const nameField = document.getElementById("auth-name");
 let isSignup = false;
 
 // Check login on page load
-if (localStorage.getItem("isLoggedIn") === "true") {
+/*if (localStorage.getItem("isLoggedIn") === "true") {
   const user = localStorage.getItem("currentUser");
 
   if (user) {
@@ -366,7 +366,11 @@ if (localStorage.getItem("isLoggedIn") === "true") {
     loadUserData();
     showYesterdaySummary();
   }
-}
+}*/
+
+// Always show login page when website opens
+authSection.style.display = "flex";
+mainSite.style.display = "none";
 
 // Toggle Login / Signup
 toggleLink.addEventListener("click", () => {
