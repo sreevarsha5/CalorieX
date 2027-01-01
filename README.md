@@ -34,7 +34,7 @@ The application provides a simple and user-friendly interface to manage daily fo
 ### 1. Login Page
 ![Login Page](screenshots/login.png)
 
-### 2. Homepage – Track Calories Smarter
+### 2. Homepage
 ![Homepage](screenshots/homepage.png)
 
 ### 3. Why CalorieX?
@@ -51,7 +51,6 @@ The application provides a simple and user-friendly interface to manage daily fo
 
 ### 7. History
 ![History](screenshots/history.png)
-
 
 ## Project Structure
 
