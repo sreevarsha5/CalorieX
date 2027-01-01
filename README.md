@@ -38,7 +38,7 @@ The application provides a simple and user-friendly interface to manage daily fo
 ![Homepage](screenshots/homepage.png)
 
 ### 3. Why CalorieX?
-![Why CalorieX](screenshots/why-caloriex.png)
+![Why CalorieX](https://raw.githubusercontent.com/sreevarsha5/CalorieX/main/screenshots/why-caloriex.png)
 
 ### 4. BMI Calculator
 ![BMI Calculator](screenshots/bmi-calculator.png)
