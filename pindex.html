@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalorieX</title>
+  <meta name="description" content="Smart calorie tracker website to monitor daily calorie intake.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="pstyle.css">
+</head>
+<body>
+
+  <!-- AUTH SECTION -->
+<div id="auth-section" style="position:fixed;top:0;left:0;width:100%;height:100%;background:#f7f2eb;z-index:9999;display:flex;justify-content:center;align-items:center;">
+
+  <div class="tracker-box" style="width:350px;">
+    
+    <h2 class="text-center mb-3" id="auth-title">Login</h2>
+
+    <input type="text" id="auth-name" class="form-control mb-3" placeholder="Name" style="display:none;">
+    <input type="email" id="auth-email" class="form-control mb-3" placeholder="Email">
+    <input type="password" id="auth-password" class="form-control mb-3" placeholder="Password">
+
+    <button id="auth-btn" class="btn nav-btn w-100">Login</button>
+
+    <p class="text-center mt-3">
+      <span id="toggle-text">Don't have account?</span>
+      <a href="#" id="toggle-link">Sign Up</a>
+    </p>
+
+  </div>
+</div>
+<div id="main-site">
+  <!-- Navbar -->
+  <nav class="navbar navbar-light navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="./images/logo.png" width="70" height="70" alt="CalorieX Logo" class="me-2">
+        CalorieX
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tracker">Tracker</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#history">History</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bmi">BMI</a></li>
+        </ul>
+
+        <a href="#tracker" class="btn nav-btn">Get Started</a>
+      </div>
+      <button onclick="logout()" class="btn nav-btn">Logout</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="container text-center">
+      <h1 class="hero-title">Track Calories Smarter</h1>
+      <p class="hero-text">Small choices today create a healthier tomorrow.</p>
+      <a href="#tracker" class="btn hero-btn">Start Tracking</a>
+      <a href="#bmi" class="btn hero-btn ms-2">Check BMI</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+<section id="features" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Why Use CalorieX?</h2>
+      <p class="section-subtitle">A simple and smart way to monitor your daily calorie intake.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="feature-card h-100 text-center" id="feature-goal">
+          <div class="feature-icon">🎯</div>
+          <h4>Set Goal</h4>
+          <p>Set your daily calorie goal and track how much you consume.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="feature-card h-100 text-center" id="feature-meals">
+          <div class="feature-icon">🍽️</div>
+          <h4>Select Meals</h4>
+          <p>Choose breakfast, lunch, dinner, or snacks and add food based on quantity.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="feature-card h-100 text-center" id="feature-progress">
+          <div class="feature-icon">📊</div>
+          <h4>Track Progress</h4>
+          <p>See total calories, remaining calories, and progress instantly.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="feature-card h-100 text-center" id="feature-bmi">
+          <div class="feature-icon">⚖️</div>
+          <h4>BMI Calculator</h4>
+          <p>Check your Body Mass Index and understand your health status instantly.</p>
+       </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bmi" class="py-5">
+  <div class="container">
+    <div class="tracker-box">
+      
+      <div class="text-center mb-4">
+        <h2 class="section-title">BMI Calculator</h2>
+        <p class="section-subtitle">Check your Body Mass Index instantly.</p>
+      </div>
+
+      <!-- Inputs -->
+      <div class="row g-3 mb-4">
+        <div class="col-md-5">
+          <input type="number" id="height" class="form-control custom-input" placeholder="Height (cm)">
+        </div>
+
+        <div class="col-md-5">
+          <input type="number" id="weight" class="form-control custom-input" placeholder="Weight (kg)">
+        </div>
+
+        <div class="col-md-2 d-grid">
+          <button id="bmi-btn" class="btn nav-btn">Calculate</button>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="text-center">
+        <h4>Your BMI: <span id="bmi-result">0</span></h4>
+        <p id="bmi-status" class="fw-semibold"></p>
+        <p id="bmi-advice" class="mt-2"></p>
+      </div>
+      <!-- Diet Plan -->
+<div id="diet-plan-box" class="mt-4" style="display:none;">
+  <h5 class="fw-bold">Recommended Diet Plan</h5>
+  <ul id="diet-plan" class="mt-2"></ul>
+</div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Tracker Section -->
+  <section id="tracker" class="py-5">
+    <div class="container">
+      <div class="tracker-box">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Calorie Tracker</h2>
+          <p class="section-subtitle">Select food, enter quantity, and calculate calories easily.</p>
+        </div>
+
+        <!-- Goal Input -->
+        <div class="row g-3 mb-4">
+          <div class="col-md-8">
+            <input type="number" id="goal-input" class="form-control custom-input" placeholder="Enter daily calorie goal">
+          </div>
+          <div class="col-md-4 d-grid">
+            <button id="set-goal-btn" class="btn nav-btn">Set Goal</button>
+          </div>
+        </div>
+<p id="yesterday-msg" style="font-weight:bold; text-align:center; margin-bottom:15px;"></p>
+        <!-- Summary Cards -->
+        <div class="row g-3 mb-4 text-center">
+          <div class="col-md-4">
+            <div class="summary-card">
+              <h5>Goal</h5>
+              <p id="goal">0</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="summary-card">
+              <h5>Consumed</h5>
+              <p id="consumed">0</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="summary-card">
+              <h5>Remaining</h5>
+              <p id="remaining">0</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Food Input Row -->
+        <div class="row g-3 mb-4">
+          <div class="col-md-3">
+            <select id="meal-type" class="form-select custom-input">
+              <option value="Breakfast">Breakfast</option>
+              <option value="Lunch">Lunch</option>
+              <option value="Dinner">Dinner</option>
+              <option value="Snacks">Snacks</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <select id="food-select" class="form-select custom-input"></select>
+          </div>
+
+          <div class="col-md-3">
+           <input type="number" id="quantity" class="form-control custom-input" placeholder="Enter quantity">
+          </div>
+
+          <div class="col-md-2 d-grid">
+            <button id="add-food-btn" class="btn nav-btn">Add Food</button>
+          </div>
+        </div>
+
+        <!-- Progress -->
+        <div class="mb-4">
+          <label class="form-label fw-semibold mb-2">Daily Progress</label>
+          <div class="progress custom-progress">
+            <div id="progress" class="progress-bar custom-progress-bar" style="width: 0%;">0%</div>
+          </div>
+        </div>
+
+        <!-- Food List -->
+        <div class="food-list-box">
+          <h4 class="mb-3">Today's Entries</h4>
+          <div id="food-list">
+            <p class="empty-text">No food items added yet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="progress-graphs" class="py-5">
+  <div class="container">
+    <div class="tracker-box">
+
+      <div class="text-center mb-4">
+        <h2 class="section-title">Your Progress</h2>
+        <p class="section-subtitle">Track your weekly and monthly calorie intake</p>
+      </div>
+
+      <canvas id="weeklyChart" height="100"></canvas>
+      <br>
+      <canvas id="monthlyChart" height="100"></canvas>
+
+    </div>
+  </div>
+</section>
+
+<section id="history" class="py-5">
+  <div class="container">
+    <div class="tracker-box">
+
+      <div class="text-center mb-4">
+        <h2 class="section-title">History</h2>
+        <p class="section-subtitle">Your daily calorie records</p>
+      </div>
+
+      <div id="history-list">
+        <p class="empty-text">No history available.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="contact-section py-5" id="contact">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-5 mb-4">
+        <h5 class="footer-title">CalorieX</h5>
+        <p class="footer-text">
+          Track your daily calorie intake, stay consistent, and build a healthier lifestyle with ease.
+        </p>
+
+        <div class="social-icons mt-3">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-envelope-fill"></i></a>
+          
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3 mb-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#tracker">Tracker</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-heading">Support</h6>
+        <p class="footer-text">Have questions or suggestions?</p>
+
+        <div class="d-flex">
+          <input type="email" id="footer-email" class="form-control footer-input" placeholder="Enter your email">
+          <button class="btn send-btn" id="footer-send-btn">
+            <i class="bi bi-send-fill"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="text-center mt-4">
+      <p class="mb-0">© 2026 CalorieX. All Rights Reserved</p>
+    </div>
+
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="pscript.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</div>
+</body>
+</html>

@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f7f2eb;
+  color: #333;
+  padding-top: 85px;
+}
+
+/* Navbar */
+.custom-navbar {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 12px 0;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e86a33 !important;
+}
+
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  margin: 0 12px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #e86a33 !important;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #e86a33;
+  left: 0;
+  bottom: -4px;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-btn {
+  background-color: #e86a33;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 22px;
+  font-weight: 600;
+}
+
+.nav-btn:hover {
+  background-color: #d45b28;
+  color: white;
+}
+
+/* ✅ FIX: Hide ONLY "Get Started" button (anchor), NOT logout */
+.navbar a.nav-btn {
+  display: none;
+}
+
+/* Hero */
+.hero-section {
+  min-height: 100vh;
+  border-radius: 0 0 30px 30px;
+  color: #fff7f0;
+  background: linear-gradient(rgba(40,25,15,0.4), rgba(40,25,15,0.4)), url("./images/image1.jpg");
+  background-size: cover;
+  background-position: center;
+  animation: bgSlide 12s infinite;
+}
+
+@keyframes bgSlide {
+  0%, 33% {
+    background-image: linear-gradient(rgba(40,25,15,0.4), rgba(40,25,15,0.4)), url("./images/image1.jpg");
+  }
+  34%, 66% {
+    background-image: linear-gradient(rgba(40,25,15,0.4), rgba(40,25,15,0.4)), url("./images/image2.jpg");
+  }
+  67%, 100% {
+    background-image: linear-gradient(rgba(40,25,15,0.4), rgba(40,25,15,0.4)), url("./images/image3.avif");
+  }
+}
+
+.hero-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.hero-text {
+  color: #f7f3ee;
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: 0 auto 1.5rem;
+}
+
+.hero-btn {
+  background-color: #e86a33;
+  color: white;
+  border-radius: 30px;
+  padding: 12px 28px;
+  font-weight: 600;
+}
+
+.hero-btn:hover {
+  background-color: #d45b28;
+  color: white;
+}
+
+/* Sections */
+.section-title {
+  color: #e86a33;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  color: #666;
+}
+
+/* Feature cards */
+.feature-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Tracker */
+.tracker-box {
+  background: white;
+  padding: 35px 28px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.custom-input {
+  border-radius: 12px;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+}
+
+.custom-input:focus {
+  border-color: #e86a33;
+  box-shadow: none;
+}
+
+.summary-card {
+  background: #fff5ee;
+  border-radius: 18px;
+  padding: 22px 12px;
+  height: 100%;
+}
+
+.summary-card h5 {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.summary-card p {
+  color: #e86a33;
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.custom-progress {
+  height: 24px;
+  background-color: #f4dfd2;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.custom-progress-bar {
+  background-color: #e86a33;
+  font-weight: 600;
+}
+
+/* Food list */
+.food-list-box {
+  background: #fff9f4;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+.food-item {
+  background: white;
+  border: 1px solid #f0ddd2;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.food-item strong {
+  color: #e86a33;
+}
+
+.empty-text {
+  color: #777;
+  margin-bottom: 0;
+}
+
+/* Footer */
+.footer-title {
+  color: #e86a33;
+  font-weight: 700;
+}
+
+.footer-heading {
+  font-weight: 600;
+}
+
+.footer-text {
+  color: #666;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #666;
+}
+
+.footer-links a:hover {
+  color: #e86a33;
+}
+
+.footer-input {
+  border-radius: 20px 0 0 20px;
+}
+
+.send-btn {
+  background: #e86a33;
+  color: white;
+  border-radius: 0 20px 20px 0;
+  border: none;
+}
+
+/* BMI */
+.bmi-underweight { color: #3498db; }
+.bmi-normal { color: #2ecc71; }
+.bmi-overweight { color: #f39c12; }
+.bmi-obese { color: #e74c3c; }
+
+/* Auth */
+#main-site {
+  display: none;
+}
+
+#auth-section input {
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.3rem;
+  }
+}
