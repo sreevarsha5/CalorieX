@@ -88,7 +88,7 @@ body {
 
 @keyframes bgSlide {
   0%, 33% {
-    background-image: linear-gradient(rgba(40,25,15,0.4), rgba(40,25,15,0.4)), url("./images/image1.jpg");
+    background-image: linear-gradient(rgba(40,25,15,0.4), rgba(40,25,15,0.4)), url("./images/Image1.jpg");
   }
   34%, 66% {
     background-image: linear-gradient(rgba(40,25,15,0.4), rgba(40,25,15,0.4)), url("./images/image2.jpg");
